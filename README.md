@@ -87,3 +87,8 @@ npm install
 ## License
 
 MIT，见 [LICENSE](LICENSE)。原版权归 XiaoHe321 所有，本分支修改部分版权归 qing-lin-z。
+
+## 相关项目
+
+- [QQNT-LiteLoader-OneClick](https://github.com/qing-lin-z/QQNT-LiteLoader-OneClick)：给 QQNT 一键安装 LiteLoaderQQNT，并统一插件目录
+
