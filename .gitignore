@@ -1,0 +1,7 @@
+node_modules/
+*.bak
+*.prestable
+*.local
+images/
+qq-recalled-db/
+config.json

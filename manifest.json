@@ -1,0 +1,33 @@
+{
+    "manifest_version": 4,
+    "type": "extension",
+    "name": "防撤回",
+    "slug": "anti_recall",
+    "description": "阻止 QQNT 撤回消息，撤回的图片会缓存到本地",
+    "version": "0.3.1",
+    "icon": "./icon.png",
+    "authors": [
+        {
+            "name": "XiaoHe321",
+            "link": "https://github.com/xh321"
+        },
+        {
+            "name": "qing-lin-z",
+            "link": "https://github.com/qing-lin-z"
+        }
+    ],
+    "repository": {
+        "repo": "qing-lin-z/LiteLoaderQQNT-Anti-Recall-Fix",
+        "branch": "main",
+        "release": {
+            "tag": "0.3.1",
+            "file": "qq-anti-recall-fix.zip"
+        }
+    },
+    "platform": ["win32", "darwin", "linux"],
+    "injects": {
+        "main": "./main.js",
+        "preload": "./preload.js",
+        "renderer": "./renderer.js"
+    }
+}
